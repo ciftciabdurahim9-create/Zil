@@ -1,0 +1,84 @@
+{
+  "tatiller": [],
+  "gunler": {
+    "pazartesi": {
+      "olaylar": [
+        {"saat": "08:20", "sesler": ["anons_istiklal_oncesi.mp3", "anons_saygi_durusu.mp3", "istiklal_marsi.mp3"]},
+        {"saat": "08:30", "sesler": ["ders_zili.wav", "anons_ogretmen_ders_basla.mp3"]},
+        {"saat": "09:10", "sesler": ["ders_bitis_zili.wav", "anons_ders_bitti.mp3"]},
+        {"saat": "09:20", "sesler": ["ders_zili.wav", "anons_teneffus_bitti.mp3"]},
+        {"saat": "10:00", "sesler": ["ders_bitis_zili.wav", "anons_ders_bitti.mp3"]},
+        {"saat": "10:10", "sesler": ["ders_zili.wav", "anons_teneffus_bitti.mp3"]},
+        {"saat": "10:50", "sesler": ["ders_bitis_zili.wav", "anons_ders_bitti.mp3"]},
+        {"saat": "11:00", "sesler": ["ders_zili.wav", "anons_teneffus_bitti.mp3"]},
+        {"saat": "11:40", "sesler": ["ders_bitis_zili.wav", "anons_ders_bitti.mp3"]},
+        {"saat": "12:30", "sesler": ["ders_zili.wav", "anons_teneffus_bitti.mp3"]},
+        {"saat": "13:20", "sesler": ["ders_bitis_zili.wav", "anons_okul_cikis.mp3"]}
+      ]
+    },
+    "sali": {
+      "olaylar": [
+        {"saat": "08:30", "sesler": ["ders_zili.wav", "anons_ogretmen_ders_basla.mp3"]},
+        {"saat": "09:10", "sesler": ["ders_bitis_zili.wav", "anons_ders_bitti.mp3"]},
+        {"saat": "09:20", "sesler": ["ders_zili.wav", "anons_teneffus_bitti.mp3"]},
+        {"saat": "10:00", "sesler": ["ders_bitis_zili.wav", "anons_ders_bitti.mp3"]},
+        {"saat": "10:10", "sesler": ["ders_zili.wav", "anons_teneffus_bitti.mp3"]},
+        {"saat": "10:50", "sesler": ["ders_bitis_zili.wav", "anons_ders_bitti.mp3"]},
+        {"saat": "11:00", "sesler": ["ders_zili.wav", "anons_teneffus_bitti.mp3"]},
+        {"saat": "11:40", "sesler": ["ders_bitis_zili.wav", "anons_ders_bitti.mp3"]},
+        {"saat": "12:30", "sesler": ["ders_zili.wav", "anons_teneffus_bitti.mp3"]},
+        {"saat": "13:20", "sesler": ["ders_bitis_zili.wav", "anons_okul_cikis.mp3"]}
+      ]
+    },
+    "carsamba": {
+      "olaylar": [
+        {"saat": "08:30", "sesler": ["ders_zili.wav", "anons_ogretmen_ders_basla.mp3"]},
+        {"saat": "09:10", "sesler": ["ders_bitis_zili.wav", "anons_ders_bitti.mp3"]},
+        {"saat": "09:20", "sesler": ["ders_zili.wav", "anons_teneffus_bitti.mp3"]},
+        {"saat": "10:00", "sesler": ["ders_bitis_zili.wav", "anons_ders_bitti.mp3"]},
+        {"saat": "10:10", "sesler": ["ders_zili.wav", "anons_teneffus_bitti.mp3"]},
+        {"saat": "10:50", "sesler": ["ders_bitis_zili.wav", "anons_ders_bitti.mp3"]},
+        {"saat": "11:00", "sesler": ["ders_zili.wav", "anons_teneffus_bitti.mp3"]},
+        {"saat": "11:40", "sesler": ["ders_bitis_zili.wav", "anons_ders_bitti.mp3"]},
+        {"saat": "12:30", "sesler": ["ders_zili.wav", "anons_teneffus_bitti.mp3"]},
+        {"saat": "13:20", "sesler": ["ders_bitis_zili.wav", "anons_okul_cikis.mp3"]}
+      ]
+    },
+    "persembe": {
+      "olaylar": [
+        {"saat": "08:30", "sesler": ["ders_zili.wav", "anons_ogretmen_ders_basla.mp3"]},
+        {"saat": "09:10", "sesler": ["ders_bitis_zili.wav", "anons_ders_bitti.mp3"]},
+        {"saat": "09:20", "sesler": ["ders_zili.wav", "anons_teneffus_bitti.mp3"]},
+        {"saat": "10:00", "sesler": ["ders_bitis_zili.wav", "anons_ders_bitti.mp3"]},
+        {"saat": "10:10", "sesler": ["ders_zili.wav", "anons_teneffus_bitti.mp3"]},
+        {"saat": "10:50", "sesler": ["ders_bitis_zili.wav", "anons_ders_bitti.mp3"]},
+        {"saat": "11:00", "sesler": ["ders_zili.wav", "anons_teneffus_bitti.mp3"]},
+        {"saat": "11:40", "sesler": ["ders_bitis_zili.wav", "anons_ders_bitti.mp3"]},
+        {"saat": "12:30", "sesler": ["ders_zili.wav", "anons_teneffus_bitti.mp3"]},
+        {"saat": "13:20", "sesler": ["ders_bitis_zili.wav", "anons_okul_cikis.mp3"]}
+      ]
+    },
+    "cuma": {
+      "olaylar": [
+        {"saat": "08:25", "sesler": ["anons_temizlik.mp3"]},
+        {"saat": "08:30", "sesler": ["ders_zili.wav", "anons_ogretmen_ders_basla.mp3"]},
+        {"saat": "09:10", "sesler": ["ders_bitis_zili.wav", "anons_ders_bitti.mp3"]},
+        {"saat": "09:20", "sesler": ["ders_zili.wav", "anons_teneffus_bitti.mp3"]},
+        {"saat": "10:00", "sesler": ["ders_bitis_zili.wav", "anons_ders_bitti.mp3"]},
+        {"saat": "10:10", "sesler": ["ders_zili.wav", "anons_teneffus_bitti.mp3"]},
+        {"saat": "10:50", "sesler": ["ders_bitis_zili.wav", "anons_ders_bitti.mp3"]},
+        {"saat": "11:00", "sesler": ["ders_zili.wav", "anons_teneffus_bitti.mp3"]},
+        {"saat": "11:40", "sesler": ["ders_bitis_zili.wav", "anons_okul_cikis.mp3"]}
+      ]
+    },
+    "cumartesi": {
+      "olaylar": [
+        {"saat": "08:30", "sesler": ["ders_zili.wav", "anons_ogretmen_ders_basla.mp3"]},
+        {"saat": "09:10", "sesler": ["ders_bitis_zili.wav", "anons_okul_cikis.mp3"]}
+      ]
+    },
+    "pazar": {
+      "olaylar": []
+    }
+  }
+}
