@@ -8,7 +8,14 @@ assets/sounds/istiklal_marsi.mp3 olarak koymanız gerekir.
 import math
 import os
 import struct
+import sys
 import wave
+
+# Windows CI konsolu (cp1252) Türkçe karakterleri yazdıramaz; çıktıyı UTF-8'e zorla
+try:
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+except AttributeError:
+    pass
 
 RATE = 22050
 AMP = 0.6 * 32767
@@ -96,4 +103,4 @@ if __name__ == "__main__":
     make_siren()
     make_announcements()
     print("Ses dosyaları hazır:", os.path.abspath(OUT))
-  
+    
